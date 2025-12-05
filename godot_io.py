@@ -169,7 +169,7 @@ def load_dat_file(path):
             with io.BytesIO(decrypted_data) as f_mem:
                 # HEADER LOGIC CHANGE:
                 # The first 4 bytes are the size of the data that follows.
-                # expected_len = struct.unpack("<I", f_mem.read(4))[0]
+                expected_len = struct.unpack("<I", f_mem.read(4))[0]
                 
                 # We can verify it, but for loading we largely trust the file if it parses
                 # You could add: if expected_len != len(decrypted_data) - 4: print("Warning...")

@@ -32,7 +32,7 @@ CLASS_BONUS_MAP = {
 BLUEPRINTS = {
     0: "None",
     109: "Strength +5", 119: "Vitality +5", 129: "Charisma +5", 139: "Intellect +5",
-    149: "Agility +5", 159: "Stamina +5", 169: "Attack +5", 179: "Defense +5"
+    149: "Agility +5", 159: "Stamina +5", 169: "Attack +5", 179: "Defence +5"
 }
 
 RUNES = {
